@@ -1,0 +1,12 @@
+{
+  "name": "fringe-feasibility-field-guide",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "vite --host 0.0.0.0",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}
