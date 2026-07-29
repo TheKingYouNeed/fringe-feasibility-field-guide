@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pending.stackblitz.io/sitemap.xml
+Sitemap: https://cdn.jsdelivr.net/gh/TheKingYouNeed/fringe-feasibility-field-guide@v1.0.0/sitemap.xml
